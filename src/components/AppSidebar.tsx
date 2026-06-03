@@ -11,6 +11,7 @@ import {
   Plus,
   Projector,
   ChevronDown,
+  CircleQuestionMark,
 } from "lucide-react";
 import {
   Sidebar,
@@ -114,17 +115,14 @@ const AppSidebar = () => {
           </SidebarGroupContent>
         </SidebarGroup>
         <SidebarGroup>
-          <SidebarGroupLabel>Projects</SidebarGroupLabel>
-          <SidebarGroupAction>
-            <Plus /> <span className="sr-only">Add Project</span>
-          </SidebarGroupAction>
+          <SidebarGroupLabel>Pages</SidebarGroupLabel>
           <SidebarGroupContent>
             <SidebarMenu>
               <SidebarMenuItem>
                 <SidebarMenuButton asChild>
-                  <Link href="/#">
-                    <Projector />
-                    See All Projects
+                  <Link href="faqs">
+                    <CircleQuestionMark />
+                    FAQs
                   </Link>
                 </SidebarMenuButton>
               </SidebarMenuItem>
