@@ -19,7 +19,7 @@ import { SidebarTrigger } from "./ui/sidebar";
 const Navbar = () => {
 const { setTheme } = useTheme()
   return (
-    <nav className="p-4 flex items-center justify-between border-b">
+    <nav className="p-4 flex items-center justify-between border-b sticky top-0 z-10 bg-background">
         {/* Left-side Navigation */ }
         <SidebarTrigger />
 
